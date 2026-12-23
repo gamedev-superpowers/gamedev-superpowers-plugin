@@ -1,0 +1,132 @@
+# Looks off, flat, fake or unreadable
+
+Open this page when the symptom could come from several areas and the checks in translator.md did not settle it.
+
+**Check first:** Desaturate the frame to grayscale first to check figure-ground separation, value grouping and silhouettes. Then switch off textures and inspect plain gray shapes: if it still reads poorly, fix shape language or lighting; if it reads cleanly, fix materials, palette ramps or texel density.
+
+Then match what the user sees to the lines below. More than one can apply. Skip areas the project does not have (no network code, no VR, no physics engine).
+
+## Origins
+
+- A rotated track still looks like a flat map: [Mode 7 and the road to the horizon](../lessons/mode-7.md)
+- A floor or road in a 2D game looks flat: [Line and column scroll on the Mega Drive](../lessons/line-and-column-scroll.md)
+
+## Engines that changed games
+
+- Curved walls look faceted up close: [Quake III shader scripts and Bézier patches](../lessons/quake3-shaders-patches.md)
+
+## Story & dialogue
+
+- interface feels pasted on top of the world: [Diegetic and non-diegetic cues](../lessons/diegetic-and-non-diegetic.md)
+- moral choices feel fake: [Ludonarrative alignment](../lessons/ludonarrative-alignment.md)
+- ending feels flat: [Narrative pacing and framing](../lessons/narrative-pacing-and-framing.md)
+
+## Visual foundations
+
+- Character pose is hard to read: [Silhouette readability](../lessons/silhouette-readability.md)
+- Exit blends into scenery: [Value grouping](../lessons/value-grouping.md)
+- the scene looks flat: [Tangents and depth clarity](../lessons/tangents-and-depth-clarity.md)
+- characters are hard to read from a top-down camera: [Scale, proportion and consistency](../lessons/scale-proportion-and-consistency.md)
+- scene looks flat: [Lighting for readability and mood](../lessons/lighting-for-readability-and-mood.md)
+
+## 2D game art
+
+- Background looks flat: [Parallax layers](../lessons/parallax-layers.md)
+- sprites look flat: [Palette ramps and hue shifting](../lessons/palette-ramps.md)
+
+## Retro hardware tricks
+
+- texture memory is dominated by repeated or flat areas: [Tiles, deduplication and tile budgets](../lessons/tile-reuse.md)
+- fixed-camera game looks flat or too expensive to render: [Pre-rendered views and impostors](../lessons/prerendered-views.md)
+
+## 3D modeling
+
+- Round mesh looks faceted; Smooth shading still has angular outline: [Flat and smooth shading](../lessons/flat-smooth-shading.md)
+- Hard edges look razor sharp; Prop corners never catch highlights: [Beveled edges](../lessons/beveled-edges.md)
+
+## Audio
+
+- VR audio feels flat: [HRTF and spatial audio](../lessons/hrtf-spatial-audio.md)
+
+## Collisions & queries
+
+- The player sticks to a flat wall while moving diagonally: [Kinematic character movement](../lessons/kinematic-controller.md)
+
+## Physics engines
+
+- A hanging sign swings through its angular stop: [Joints and limits](../lessons/physics-joints.md)
+- my jelly collapses flat and does not come back: [Soft bodies and volume](../lessons/soft-bodies.md)
+
+## Cars and driving
+
+- drifting feels fake: [Tire grip and slides](../lessons/tire-grip.md)
+- car looks like plastic; the doors look painted on; the generated car looks fake: [Modeling a car body](../lessons/car-body-modeling.md)
+
+## Gameplay systems
+
+- effects look uniform and fake: [Particle system](../lessons/particle-system.md)
+
+## Procedural generation
+
+- trees all look the same or are copy pasted: [L-systems](../lessons/l-systems.md)
+- noise terrain looks fake and lumpy: [Hydraulic erosion](../lessons/hydraulic-erosion.md)
+
+## 3D graphics
+
+- lighting looks faceted or inverted: [Normals](../lessons/normals.md)
+- trees made of quads look flat or turn edge-on: [Billboarding](../lessons/billboarding.md)
+- shadows float away from objects (peter-panning): [Shadow maps](../lessons/shadow-maps.md)
+
+## Textures & materials
+
+- metal looks like plastic: [PBR maps](../lessons/pbr-maps.md)
+- surface looks like wet plastic: [Normal map](../lessons/normal-map.md)
+- terrain looks like stair steps or terraces up close; lighting on terrain is flat or faceted along the triangle grid; bricks and cobbles look painted on at grazing angles; parallax surfaces swim or flatten when seen edge-on: [Height maps](../lessons/height-maps.md)
+
+## Materials & surfaces
+
+- everything looks like shiny plastic: [A moving highlight](../lessons/surface-finish.md)
+- decals look flat and ignore lighting and the normal map: [Decals](../lessons/decals.md)
+- wet surfaces look like plastic or are too dark everywhere, even on metal: [Weathering: wear, dirt, wetness and snow](../lessons/weathering-masks.md)
+- triplanar normals look flat or lit from the wrong side: [Triplanar mapping](../lessons/triplanar-mapping.md)
+- grass to dirt blend looks smeared and fake: [Height-based material blending](../lessons/height-blending.md)
+- skin looks like plastic or wax; leaves and grass look opaque and flat against the sun: [Subsurface scattering and translucency](../lessons/subsurface-scattering.md)
+- metal and plastic look like the same material: [Microfacet BRDF: GGX, Fresnel and energy](../lessons/microfacet-brdf.md)
+- car paint looks like flat colored plastic with no depth; velvet or cloth looks like hard plastic with no glow at the edges: [Clear coat, sheen, anisotropy and thin film](../lessons/material-lobes.md)
+- eyes look flat from the side; the iris looks painted on the surface of the eye: [Cornea, iris and catchlights](../lessons/eye-shading.md)
+- hair looks like plastic: [Hair and fiber scattering](../lessons/hair-shading.md)
+
+## Lighting & ray tracing
+
+- lighting looks flat and shadows are filled with one ambient color; characters look pasted on top of a nicely baked level: [Global illumination](../lessons/global-illumination.md)
+- metal and plastic look fake under point lights: [Area lights and light shapes](../lessons/area-lights.md)
+- objects look like they float above the ground: [Ambient occlusion](../lessons/ambient-occlusion.md)
+- indoor lighting looks flat and dull even with several lights; metal looks black or flat gray; the character looks pasted on and does not match the environment: [Image-based lighting](../lessons/image-based-lighting.md)
+- moving characters receive flat ambient light: [Light probes and spherical harmonics](../lessons/light-probes.md)
+
+## Shaders & post-processing
+
+- the game looks flat and gray compared with screenshots from the engine; lights clip to flat white blobs: [The post-processing stack](../lessons/post-stack.md)
+- bright areas are blown out to flat white: [Tone mapping and exposure](../lessons/tone-mapping.md)
+
+## Environment rendering
+
+- rain looks like flat gray lines; puddles have no ripples or the ripples look fake: [Rain, snow and wet weather](../lessons/weather-effects.md)
+- snow trails look flat or cannot be seen: [Deformable snow and mud](../lessons/deformable-snow.md)
+- my grass looks flat and fake from the ground: [Grass rendering and interaction](../lessons/grass-rendering.md)
+- water looks like a flat blue transparent plane: [Water shading: depth, refraction, foam and caustics](../lessons/water-shading.md)
+- distant trees look like flat cardboard cutouts: [Vegetation impostors](../lessons/vegetation-impostors.md)
+- the sky looks flat or painted and does not change with the time of day: [Sky and atmospheric scattering](../lessons/atmospheric-scattering.md)
+- smoke looks flat and gray: [Explosions, fire and smoke](../lessons/explosions-fire-and-smoke.md)
+- water looks flat or like a scrolling texture: [Ocean waves: Gerstner and FFT](../lessons/ocean-waves.md)
+- clouds look like flat cards or a painted skybox: [Volumetric clouds](../lessons/volumetric-clouds.md)
+- clouds fall apart or look flat when the player flies into them: [Voxel clouds: Nubis³](../lessons/nubis-cubed.md)
+
+## VR
+
+- VR text is blurry or hard to read: [UI in VR](../lessons/vr-ui.md)
+
+## Accessibility & localization
+
+- players say the font is hard to read: [Text people can read](../lessons/readable-text.md)
+- subtitles are hard to read: [Subtitles and captions](../lessons/subtitles-and-captions.md)

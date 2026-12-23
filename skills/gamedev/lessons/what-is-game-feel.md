@@ -1,0 +1,55 @@
+# What is game feel?
+
+Also called: game feel, virtual sensation, Swink, tight controls, floaty controls, responsive controls, game juice.
+
+Why the same rules can feel tight, floaty or dead. Background for people (explanation and interactive demo): https://gamedevsuperpowers.com/lessons/what-is-game-feel/
+
+## Symptoms
+
+- the controls feel floaty, mushy or stiff but the numbers look fine
+- the game works but feels lifeless
+- playtesters say the character is hard to steer
+
+## Use it when
+
+Use the three layers as a checklist when someone says the controls feel wrong but cannot say why. Ask which layer fails: late or mushy response is control, sliding through or sticking to things is space, and correct but lifeless is polish. Turn-based and menu-driven games still have feel in their cursor, buttons and transitions.
+
+## Not when
+
+Do not start with polish when the complaint is about control: measure latency and acceleration first. Do not copy another game's numbers blindly; they depend on its camera distance, character size and level scale.
+
+## Targets and checks
+
+Inject a press at a known frame, log the first frame in which the character's velocity and then its drawn position change, and assert the motion shows within 3 frames at 60 fps (50 ms). Log the time to top speed, the time to stop, the jump height and the time to apex, and compare them with the tuning record. Capture the same scripted input with each polish switch off and on. Ask the user to have two or three people play both versions without being told which is which: a log cannot say which one feels better. Runnable recipes: [feel](../../game-verify/feel.md).
+
+## Reference design
+
+One proven design with starting values, not a list to copy. Where it gives a formula, take the numbers from the outcome this game needs. Handle every cause of the complaint, including causes this design does not cover, and let the project's conventions and engine overrule it.
+
+Audit feel in three layers and fix them in order. Control: measure input-to-motion latency (target under 50 ms, at most 3 frames at 60 fps) and keep acceleration, turn and stop times explicit tuning values. Space: make every contact (floor, wall, ceiling, hittable object) produce a response in the same frame. Polish: add landing dust, squash and a sound only after control and collision feel right without them. Keep a switch for each polish effect so it can be A/B tested.
+
+- **Unity:** Keep handling values on a ScriptableObject so they can be tuned in Play Mode. Read input in Update and apply it in the same frame for kinematic controllers; a Rigidbody driven from FixedUpdate adds up to one physics step of delay.
+- **Unreal:** UCharacterMovementComponent exposes MaxAcceleration, BrakingDecelerationWalking, GroundFriction, GravityScale and AirControl; tune them live with the Details panel during PIE.
+- **Godot:** Put handling values in an exported Resource and apply input in _physics_process with move_and_slide(); enable physics interpolation if rendering runs faster than physics.
+
+## Traps
+
+Adding particles and shake to hide slow or floaty controls. Tuning feel at a different frame rate from the one players use. Changing several handling values at once, so nobody knows which one helped. Judging feel from a video instead of with the controller in hand.
+
+## In VR
+
+In VR the player's own head and hands are the real-time control layer; never add latency or smoothing to head tracking. Polish such as screen shake is a comfort risk; use controller haptics and sound instead.
+
+## Sources
+
+This page is a summary. Open a source when a number, a limit or a failure case decides the work and the page does not settle it. Lines marked "Verified fact" were read in the source when the lesson was written. Start with the first.
+
+- [Game Feel: A Game Designer's Guide to Virtual Sensation](https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (Steve Swink, 2008, Ch. 1 Defining Game Feel (real-time control, simulated space, polish)). The source of the three-layer definition, with measurements of classic games' controllers.
+- [Game Feel: The Secret Ingredient](https://www.gamedeveloper.com/design/game-feel-the-secret-ingredient) (Steve Swink, 2007). Swink's short article version of the idea, with Super Mario 64 and other examples of control that feels physical.
+- [Principles of Virtual Sensation](https://www.gamedeveloper.com/design/principles-of-virtual-sensation) (Steve Swink, 2006). Swink's earlier essay on how input, response and context combine into the feeling of handling a virtual object.
+- [Juice It or Lose It](https://www.gdcvault.com/play/1016487/Juice-It-or-Lose) (Martin Jonasson, Petri Purho, 2012). The classic live demo: one plain breakout clone gains feel one effect at a time.
+- [Platformer Toolkit](https://gmtk.itch.io/platformer-toolkit) (Mark Brown (Game Maker's Toolkit), 2022). Playable sandbox that changes acceleration, jump and gravity values while you play; the quickest way to feel what each number does.
+
+Shipped games:
+
+- **Marvel’s Spider-Man**: Insomniac kept the physics and added assists meant to go unnoticed. The simulation swings from a pivot moved away from the wall while the web still touches it, and camera pitch and field of view change to sell the arc and the speed. [Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man](https://www.youtube.com/watch?v=OEaGEaCUq3g)

@@ -1,0 +1,12 @@
+{
+  "name": "gamedev-superpowers",
+  "description": "Game development knowledge for coding agents",
+  "owner": { "name": "GameDev Superpowers" },
+  "plugins": [
+    {
+      "name": "gamedev-superpowers",
+      "description": "A way of working on game requests for coding agents, with a search over game development techniques: outcomes to measure, every lever, what shipped games do, Unity, Unreal and Godot notes, traps, checks and primary sources.",
+      "source": "./"
+    }
+  ]
+}
