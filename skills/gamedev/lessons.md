@@ -80,7 +80,7 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 
 - [What is game feel?](lessons/what-is-game-feel.md) (game feel, virtual sensation, Swink, tight controls, floaty controls, responsive controls): the controls feel floaty, mushy or stiff but the numbers look fine; the game works but feels lifeless; playtesters say the character is hard to steer
 - [Juice and feedback layers](lessons/juice-and-feedback-layers.md) (juice, juiciness, game juice, feedback, screenshake, polish): hits feel weak even though the damage numbers are right; the game feels like a spreadsheet; the screen is so busy that players miss bullets
-- [Coyote time](lessons/coyote-time.md) (coyote jump, ledge forgiveness, jump grace period, late jump, ledge grace, platformer jump forgiveness): players say 'I pressed jump!' at ledges; jumps at the end of platforms get eaten
+- [Coyote time](lessons/coyote-time.md) (coyote jump, ledge forgiveness, jump grace period, late jump, ledge grace, platformer jump forgiveness): players say 'I pressed jump!' at ledges; jumps at the end of platforms get eaten; jumping off the edge of a platform is unfair or unreliable
 - [Screen shake](lessons/screen-shake.md) (camera shake, trauma, trauma-based shake, Perlin noise shake, Cinemachine Impulse, UCameraShakeBase): shake feels jittery or cheap; many small hits make constant noise; shake is not frame-rate independent
 - [Acceleration and friction](lessons/acceleration-and-friction.md) (movement smoothing, ground friction, MoveTowards, braking deceleration, momentum, ice sliding): movement feels icy; movement feels robotic or too twitchy; turning around is sluggish
 - [Easing](lessons/easing.md) (tweening, tween, easing functions, ease in ease out, easeOutCubic, Penner easing): UI motion feels mechanical; tweens start or stop abruptly; overshoot looks wrong
@@ -148,17 +148,136 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 - [Narrative pacing and framing](lessons/narrative-pacing-and-framing.md) (pacing, intensity curve, AI director, peak-end rule, framing, safe room): combat is nonstop and tiring; game feels slow and boring in the middle; story is drowned out by action; players skip all the dialogue; dying feels like wasted time; every level has the same rhythm; ending feels flat
 - [Dynamic dialogue rules](lessons/dynamic-dialogue-rules.md) (contextual dialogue, barks, response rules, fuzzy pattern matching, facts and criteria, specificity): characters repeat the same barks; NPC lines ignore what is happening; bark system is a giant if else; companions feel unaware; two characters talk over each other; dialogue plays after the situation changed; writers cannot add new contextual lines
 
+## Train your eye
+
+- [Seeing against naming](lessons/seeing-vs-naming.md) (symbol drawing, observational drawing, negative space): my drawings look childish
+- [Taste is trainable](lessons/taste-is-trainable.md) (visual literacy, perceptual learning): I have no taste; I do not know why it looks bad
+- [The squint test](lessons/squint-test.md) (squint test, low-pass, thumbnail read): the image looks busy; nothing stands out
+- [Describe before you judge](lessons/describe-before-you-judge.md) (Feldman method, formal analysis, critique): give me feedback on this image; it looks off
+- [First read, second read](lessons/first-read.md) (visual hierarchy, read, glance value): people miss the main thing; confusing key art
+- [Contrast and affinity](lessons/contrast-and-affinity.md) (contrast, affinity, visual intensity): make it pop; too busy; boring
+- [Why we like what we like](lessons/why-we-like-it.md) (processing fluency, inverted U, complexity): forgettable; generic looking
+
+## Light and dark
+
+- [Notan: the two-value design](lessons/notan.md) (notan, massing, two-value study, thumbnail): scattered composition; no strong design
+- [Local value and light](lessons/local-value.md) (local value, albedo, light family, shadow family): objects look flat; white object looks wrong in shadow
+- [Value is relative](lessons/relative-value.md) (simultaneous contrast, lightness constancy, checker shadow): light does not glow; highlight looks dull
+- [High key, low key](lessons/value-key.md) (high key, low key, tonal key, chiaroscuro): night scene looks gray; no mood
+- [Hard, soft and lost edges](lessons/edges.md) (lost and found edges, sfumato, edge control): looks cut out; pasted on look; stiff rendering
+
+## Color
+
+- [Hue, value, chroma](lessons/hue-value-chroma.md) (hue, value, chroma, saturation, Munsell, HSL): color looks wrong; too saturated
+- [Color schemes on the wheel](lessons/color-schemes.md) (analogous, complementary, split complementary, triadic, monochromatic): colors clash; which colors go together
+- [Proportion: 60, 30, 10](lessons/color-proportion.md) (60-30-10, dominance, accent): accent color does not stand out; colors look random
+- [Color is relative](lessons/color-is-relative.md) (simultaneous contrast, color interaction, Albers): eyedropped color looks dead; shadow looks too blue
+- [Warm and cool](lessons/color-temperature.md) (warm, cool, color temperature, chromatic gray): grays look dead; flat neutral design
+- [Mixing paint, mixing light](lessons/mixing-color.md) (additive, subtractive, gamma, linear light, CMYK): dark fringe in blur; muddy gradient
+- [Color and emotion](lessons/color-and-emotion.md) (color psychology, mood, color coding): wrong mood; which color means danger
+- [Building a palette](lessons/palette-building.md) (palette, ramp, swatches, design tokens): need a color palette; palette looks flat
+- [Gradients that glow](lessons/beautiful-gradients.md) (gradient, dead zone, banding, interpolation): gray middle in gradient; gradient looks cheap; banding
+- [Why HSL lies to you](lessons/perceptual-color-spaces.md) (OKLCH, OKLab, HSL, perceptual uniformity, gamut): generated palette looks uneven; yellow is too bright
+- [Gamut masking](lessons/gamut-masking.md) (gamut mask, limited palette, subjective neutral): colors do not belong together; asset looks out of place
+- [Color scripts and grading](lessons/color-script.md) (color script, color grading, teal and orange, lift gamma gain): levels all look the same; no emotional arc
+
+## Painting light
+
+- [The anatomy of shading](lessons/anatomy-of-shading.md) (terminator, core shadow, reflected light, halftone, form shadow): shading looks flat; looks like plastic; pillow shading
+- [Cast and contact shadows](lessons/cast-shadows.md) (cast shadow, contact shadow, penumbra, ambient occlusion): object floats; looks composited; looks fake
+- [Hard light, soft light](lessons/hard-and-soft-light.md) (penumbra, softbox, area light, diffusion): light is too harsh; shadow edges look wrong
+- [Where the light comes from](lessons/light-direction.md) (Rembrandt lighting, split lighting, contre-jour, under lighting): texture looks flat; scene lacks mood
+- [Warm light, cool shadows](lessons/warm-light-cool-shadow.md) (ambient light, skylight, color temperature, bounce): shadows look dirty; render looks lifeless
+- [Atmospheric perspective](lessons/atmospheric-perspective.md) (aerial perspective, haze, fog, depth cue): no sense of depth; background competes with the foreground
+- [Key, fill and rim](lessons/key-to-fill-ratio.md) (three-point lighting, key light, fill light, rim light, lighting ratio): render looks flat; no drama; lighting looks amateur
+- [Bounce light and color bleeding](lessons/bounce-light.md) (reflected light, color bleeding, global illumination): looks pasted in; character does not fit the scene
+- [How we recognize materials](lessons/reading-materials.md) (roughness, metalness, Fresnel, specular, PBR): metal looks like plastic; everything looks like the same material
+
+## Composition
+
+- [Visual hierarchy](lessons/visual-hierarchy.md) (hierarchy, emphasis, scale): flat design; do not know where to look on the page
+- [Balance and visual weight](lessons/balance.md) (visual weight, symmetry, asymmetrical balance): feels lopsided; composition feels heavy on one side
+- [Leading lines and eye flow](lessons/leading-lines.md) (leading lines, gaze direction, eye flow, implied line): players get lost; eye leaves the picture
+- [Negative space](lessons/negative-space.md) (white space, figure-ground, breathing room): cramped; cheap looking layout; cluttered
+- [Framing and cropping](lessons/framing-and-crop.md) (crop, aspect ratio, lead room, shot size): photo is boring; subject feels lost
+- [Foreground, midground, background](lessons/depth-layers.md) (foreground, midground, background, overlap, depth cues): scene looks flat; no depth
+- [Rhythm and variation](lessons/rhythm-and-variation.md) (rhythm, repetition, clustering, variation): procedural placement looks fake; repetitive; boring pattern
+- [Big, medium, small](lessons/big-medium-small.md) (primary secondary tertiary, shape hierarchy, 70/30, greebles): boring design; noisy design; scale feels wrong
+- [Gestalt: how the eye groups things](lessons/gestalt-grouping.md) (Gestalt, proximity, similarity, closure, common region): layout is confusing; do not know what belongs together
+- [Thirds and the golden ratio: what is true](lessons/thirds-and-golden-ratio.md) (rule of thirds, golden ratio, phi, golden spiral): should I use the golden ratio
+
+## Drawing and form
+
+- [Line quality](lessons/line-quality.md) (line weight, ghosting, contour, lineart): shaky lines; drawing looks amateur; lineart looks flat
+- [Build from simple solids](lessons/build-from-primitives.md) (construction, blockout, primitives, form): cannot draw from imagination; drawing looks flat
+- [Simplify, then exaggerate](lessons/simplification.md) (stylization, abstraction, caricature, exaggeration): style is inconsistent; stylized character is not recognisable
+- [Gesture](lessons/gesture.md) (gesture, line of action, twinning, pushing the pose): pose is stiff; character looks like a mannequin
+- [Straights against curves](lessons/straights-against-curves.md) (straights against curves, asymmetry, contour rhythm): limbs look like sausages; shapes look limp
+- [Linear perspective](lessons/linear-perspective.md) (vanishing point, horizon line, one-point, two-point, three-point): perspective looks wrong; character does not stand in the scene
+- [Circles in perspective](lessons/ellipses.md) (ellipse, minor axis, cylinder): cup looks wrong; wheels look wrong
+- [Cross-contours](lessons/cross-contours.md) (cross-contour, wrapping lines, hatching): clothes look flat; texture does not follow the shape
+- [Foreshortening and overlap](lessons/foreshortening.md) (foreshortening, overlap, T-junction): arm looks too short; pose looks flat
+- [Lens and field of view](lessons/lens-and-field-of-view.md) (focal length, FOV, perspective distortion, dolly zoom, compression): face looks distorted; render looks like a toy
+
+## Figures that act
+
+- [Figure proportions](lessons/figure-proportions.md) (head heights, proportion, canon): body looks wrong; adult looks like a child
+- [Constructing a head](lessons/head-construction.md) (Loomis head, facial proportions, brow line): face looks off; portrait looks wrong
+- [Designing a character](lessons/character-design.md) (character design, silhouette, value gradient, thumbnails): character is generic; character design is boring
+- [Weight and balance in a pose](lessons/weight-and-balance.md) (contrapposto, plumb line, center of gravity): character looks like falling; stiff standing pose
+- [Facial expression](lessons/facial-expression.md) (FACS, Duchenne smile, expression): smile looks creepy; character has no emotion
+- [Arcs and easing](lessons/arcs-and-easing.md) (arc, ease-out, cubic-bezier, breakdown): UI animation feels slow; animation looks mechanical
+- [Anticipation and follow-through](lessons/anticipation-and-follow-through.md) (anticipation, follow-through, overlapping action, telegraph): attack comes out of nowhere; animation stops abruptly
+- [Staging](lessons/staging.md) (staging, attention, motion hierarchy): players miss important events; too much going on
+- [Folds and drapery](lessons/drapery.md) (drapery, pipe fold, zigzag fold, tension point): clothes look fake; wrinkles look random
+
+## Style and finish
+
+- [What style is](lessons/what-is-style.md) (style, art style, stylization, visual identity): assets do not match; inconsistent style
+- [Constraints make style](lessons/constraints.md) (limited palette, constraints, low poly, 1-bit): I cannot draw but need game art; art looks inconsistent
+- [Using references](lessons/studying-references.md) (reference, study, master copy, mood board): design looks generic; how do I use references
+- [A map of styles](lessons/style-map.md) (chiaroscuro, impressionism, ukiyo-e, art nouveau, Bauhaus, Swiss style): make it retro; which art style is this
+- [Mood and story in one image](lessons/mood-and-story.md) (visual storytelling, mood, narrative, tension): image has no story; scene lacks emotion
+- [Pixel clusters and clean lines](lessons/pixel-clusters.md) (jaggies, pillow shading, banding, cluster, orphan pixel): pixel art looks messy; sprite looks puffy; jagged lines
+- [Texture that helps](lessons/texture-and-detail.md) (texture frequency, macro variation, noise, grain): texture is too noisy; wall looks repetitive; too clean digital look
+- [Exposure, depth of field and blur](lessons/photographic-exposure.md) (aperture, shutter speed, ISO, depth of field, bokeh): render looks like a miniature; photo is too dark or blurry
+- [Art direction](lessons/art-direction.md) (art direction, style guide, pillars, key art): how do I keep art consistent; directing artists
+
+## Judgment and practice
+
+- [Practice that works](lessons/practice-that-works.md) (deliberate practice, interleaving, spaced practice, 50% rule): how do I practice art; not improving
+- [Thumbnails and iteration](lessons/thumbnails-and-iteration.md) (thumbnails, iteration, value study, color comp): stuck on one idea; spent hours and it still looks bad
+- [Giving and taking critique](lessons/giving-critique.md) (critique, feedback, crit): review my art; how do I give feedback
+- [Choosing is the work](lessons/curating.md) (curation, selection, contact sheet): too many options; which version is best
+- [Directing with words](lessons/directing-with-words.md) (art brief, prompting, visual vocabulary): how to prompt images; AI does not give me what I want
+- [The default look of AI images](lessons/ai-default-look.md) (AI artifacts, generic aesthetics, default look): looks AI generated; AI slop; generic image
+
+## Type and interface
+
+- [Choosing a typeface](lessons/choosing-type.md) (typeface, serif, sans serif, x-height, display type): which font should I use; font looks wrong
+- [Line length and line spacing](lessons/line-length-and-leading.md) (measure, leading, line height, rivers): text is hard to read; page looks unprofessional
+- [Grids and alignment](lessons/grids-and-alignment.md) (grid, alignment, columns, optical alignment, baseline grid): layout looks messy; looks amateur
+- [Type hierarchy](lessons/type-hierarchy.md) (type scale, modular scale, weight, heading): text looks messy; headings do not stand out
+- [Spacing systems](lessons/spacing-systems.md) (spacing scale, 8pt grid, padding, whitespace): spacing feels off; UI looks homemade
+- [Kerning and tracking](lessons/kerning-and-tracking.md) (kerning, tracking, letter-spacing, optical spacing): logo spacing looks off; gaps between letters
+- [Pairing typefaces](lessons/pairing-type.md) (font pairing, superfamily, contrast): fonts do not go together
+- [Icons as a family](lessons/icon-systems.md) (iconography, stroke, optical size, keyline): icons look inconsistent
+- [Depth and shadows in interfaces](lessons/depth-and-shadows.md) (elevation, box-shadow, drop shadow): shadow looks dirty; UI looks dated
+- [Color systems for interfaces](lessons/interface-color.md) (design tokens, semantic color, dark mode, neutrals): UI colors look random; dark mode looks bad
+- [Logos and marks](lessons/logos.md) (logomark, wordmark, favicon, negative space): logo looks amateur; logo unreadable when small
+- [Charts that look good and tell the truth](lessons/chart-design.md) (data-ink ratio, direct labeling, data visualization): chart looks ugly; graph is confusing
+
 ## Visual foundations
 
-- [Shape language](lessons/shape-language.md) (shape language, character silhouette, circle square triangle, design readability): players attack the friendly NPC; enemies look interchangeable; faction reads only by color
-- [Silhouette readability](lessons/silhouette-readability.md) (silhouette test, character silhouette, readable shapes, shape language, readability at small size, thumbnail test): Character pose is hard to read; Arms disappear against the body
-- [Squash and stretch](lessons/squash-and-stretch.md) (stretch animation, 12 principles of animation, jump squash, elasticity, cartoon animation, volume preservation): landings feel stiff; fast objects look static; characters feel rigid
-- [Color harmony, temperature and saturation budgets](lessons/color-harmony-and-saturation-budgets.md) (color palette, color harmony, color scheme, complementary colors, analogous colors, triadic): the game looks garish; colors clash; assets from different packs do not match; everything on screen is competing for attention; I cannot find a color palette for my game
-- [Composition and focal points](lessons/composition-and-focal-point.md) (composition, focal point, leading lines, framing, contrast, squint test): players walk past the objective; players go the wrong way at a fork; every corner of the scene competes for attention; the level needs an arrow to be understood
-- [Areas of rest and detail density](lessons/areas-of-rest-and-detail-density.md) (areas of rest, detail density, visual noise, clutter, clustering, 70/30 rule): level looks too busy; players cannot see enemies against the walls; art pass made the level harder to read; everything looks equally important; player loses their own character
-- [Value grouping](lessons/value-grouping.md) (value structure, grayscale test, squint test, tonal values, visual hierarchy, focal point): Exit blends into scenery; Players miss the objective
-- [Timing and spacing](lessons/timing-and-spacing.md) (timing, spacing, slow in slow out, ease in ease out, twelve principles of animation, onion skin): animation looks robotic; movement feels floaty; attacks feel sluggish; UI tween looks cheap
-- [Tangents and depth clarity](lessons/tangents-and-depth-clarity.md) (tangent, overlap, figure-ground, border ownership, aerial perspective, depth cues): players misjudge distance or miss jumps; the scene looks flat; a pole seems to grow out of a character's head; platforms blend into the background; objects look stuck together
+- [Shape language](lessons/shape-language.md) (shape language, character silhouette, circle square triangle, design readability, bouba kiki): players attack the friendly NPC; enemies look interchangeable; faction reads only by color; character personality is not clear; enemies look friendly
+- [Silhouette readability](lessons/silhouette-readability.md) (silhouette test, character silhouette, readable shapes, shape language, readability at small size, thumbnail test): Character pose is hard to read; Arms disappear against the body; pose is unclear; characters look alike
+- [Squash and stretch](lessons/squash-and-stretch.md) (stretch animation, 12 principles of animation, jump squash, elasticity, cartoon animation, volume preservation): landings feel stiff; fast objects look static; characters feel rigid; ball looks stiff; landing has no impact
+- [Color harmony, temperature and saturation budgets](lessons/color-harmony-and-saturation-budgets.md) (color palette, color harmony, color scheme, complementary colors, analogous colors, triadic): the game looks garish; colors clash; assets from different packs do not match; everything on screen is competing for attention; I cannot find a color palette for my game; garish; oversaturated; pickup is not visible
+- [Composition and focal points](lessons/composition-and-focal-point.md) (composition, focal point, leading lines, framing, contrast, squint test): players walk past the objective; players go the wrong way at a fork; every corner of the scene competes for attention; the level needs an arrow to be understood; nothing stands out; eye wanders
+- [Areas of rest and detail density](lessons/areas-of-rest-and-detail-density.md) (areas of rest, detail density, visual noise, clutter, clustering, 70/30 rule): level looks too busy; players cannot see enemies against the walls; art pass made the level harder to read; everything looks equally important; player loses their own character; too much detail; noisy texture; overwhelming
+- [Value grouping](lessons/value-grouping.md) (value structure, grayscale test, squint test, tonal values, visual hierarchy, focal point): Exit blends into scenery; Players miss the objective; looks flat; looks muddy; character blends into the background
+- [Timing and spacing](lessons/timing-and-spacing.md) (timing, spacing, slow in slow out, ease in ease out, twelve principles of animation, onion skin): animation looks robotic; movement feels floaty; attacks feel sluggish; UI tween looks cheap; animation feels robotic; movement has no weight
+- [Tangents and depth clarity](lessons/tangents-and-depth-clarity.md) (tangent, overlap, figure-ground, border ownership, aerial perspective, depth cues): players misjudge distance or miss jumps; the scene looks flat; a pole seems to grow out of a character's head; platforms blend into the background; objects look stuck together; something feels stuck; flat depth
 - [Scale, proportion and consistency](lessons/scale-proportion-and-consistency.md) (metrics, scale, proportion, collision capsule, field of view, texel density): character looks like a giant or a toy; rooms feel cramped through the camera; player or camera snags in doorways; assets from different sources look mismatched; characters are hard to read from a top-down camera
 - [Lighting for readability and mood](lessons/lighting-for-readability-and-mood.md) (key light, fill light, rim light, bounce light, motivated light, three-point lighting): characters sink into the background; scene looks flat; players miss the way forward in a dark area; enemies turn into black shapes in corners; every light competes and nothing leads
 - [Color and value hierarchy](lessons/color-value-hierarchy.md) (visual hierarchy, value contrast, CIELAB, L*, saturation, readability): players cannot find pickups; character gets lost in busy scenes; level looks noisy; color-blind players miss enemies
@@ -168,7 +287,7 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 - [Sprite sheet animation](lessons/sprite-sheet-animation.md) (flipbook, frame animation, AnimatedSprite2D, SpriteFrames, Paper2D Flipbook, SubUV): animation speed changes with frame rate; wrong frame shown at sheet edges; frames bleed into each other
 - [Parallax layers](lessons/parallax-layers.md) (parallax scrolling, Parallax2D, ParallaxBackground, background layers, scroll scale, 2D depth illusion): Background looks flat; Scrolling backdrop jumps at the seam
 - [Integer pixel scaling](lessons/pixel-scaling.md) (pixel perfect, Pixel Perfect Camera, integer scaling, nearest neighbor scaling, uneven pixels, pixel art scaling): Pixel art shimmers; Sprite outlines have uneven widths
-- [Palette ramps and hue shifting](lessons/palette-ramps.md) (color ramp, hue shifting, palette, pixel art shading, chroma): shadows look gray and muddy; sprites look flat; palette keeps growing; objects look lit by different lights
+- [Palette ramps and hue shifting](lessons/palette-ramps.md) (color ramp, hue shifting, palette, pixel art shading, chroma, straight ramp): shadows look gray and muddy; sprites look flat; palette keeps growing; objects look lit by different lights; colors look flat; grass looks like plastic
 - [Sub-pixel animation](lessons/subpixel-animation.md) (sub-pixel animation, pixel snapping, anti-aliasing, pixel perfect camera): slow sprite motion hops; pixel art shimmers while camera moves; idle animation looks jerky
 
 ## Retro hardware tricks
@@ -176,14 +295,14 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 - [Pixel aspect ratio](lessons/pixel-aspect-ratio.md) (pixel aspect ratio, PAR, 8:7, display aspect ratio, non-square pixels): circles look squashed in emulator; retro art looks too wide; uneven pixel columns after stretching
 - [CRT blending and composite video](lessons/crt-blending.md) (CRT, composite video, dither transparency, CRT shader, scanlines, NTSC filter): dithered waterfall looks striped; retro art looks harsher than on original hardware; CRT filter blurs everything
 - [Indexed color and palette tricks](lessons/palette-tricks.md) (palette swap, palette cycling, color cycling, indexed palette, CLUT, recolor sprites): need enemy or team variants without drawing new sprites; recoloring sprites duplicates the whole sprite sheet; want animated water, sky or fire without frame animation; want a limited-color retro look; pixel art colors turn muddy after filtering or compression
-- [Dithering: ordered, error diffusion and blue noise](lessons/ordered-dithering.md) (Bayer matrix, Bayer dithering, Floyd-Steinberg, error diffusion, blue noise, dither pattern): gradients show visible bands in fog, sky or dark scenes; want a 1-bit or limited-palette look in a 3D game; dither pattern swims or shimmers when the camera moves; alpha transparency needs sorting and looks wrong; LOD switch pops and needs a cross-fade without blending
+- [Dithering: ordered, error diffusion and blue noise](lessons/ordered-dithering.md) (Bayer matrix, Bayer dithering, Floyd-Steinberg, error diffusion, blue noise, dither pattern): gradients show visible bands in fog, sky or dark scenes; want a 1-bit or limited-palette look in a 3D game; dither pattern swims or shimmers when the camera moves; alpha transparency needs sorting and looks wrong; LOD switch pops and needs a cross-fade without blending; banding in gradient; limited palette looks rough
 - [Tiles, deduplication and tile budgets](lessons/tile-reuse.md) (tile deduplication, tile dedup, tile budget, NES tile limit, tileset compression, tile hashing): tileset or atlas has hundreds of near-identical tiles; level art does not fit the tile or memory budget; texture memory is dominated by repeated or flat areas; pre-rendered or baked images are too big to ship; want a retro tile-limited look built from a modern image
 - [Pre-rendered views and impostors](lessons/prerendered-views.md) (impostors, octahedral impostors, imposters, prerendered backgrounds, pre-rendered backgrounds, fixed camera): a large sprite needs to look 3D as it rotates on tile hardware; distant trees or buildings cost too many triangles; objects pop when switching from mesh to billboard; want film-quality 3D on hardware that cannot render it live; character must walk behind scenery in a pre-rendered background; fixed-camera game looks flat or too expensive to render
 
 ## 3D modeling
 
 - [Flat and smooth shading](lessons/flat-smooth-shading.md) (smooth normals, Gouraud shading, Phong shading, faceted look, low poly look, shade smooth): Round mesh looks faceted; Smooth shading still has angular outline
-- [Beveled edges](lessons/beveled-edges.md) (bevel, chamfer, edge highlights, weighted normals, hard surface bevel, beveled corners): Hard edges look razor sharp; Prop corners never catch highlights
+- [Beveled edges](lessons/beveled-edges.md) (bevel, chamfer, edge highlights, weighted normals, hard surface bevel, beveled corners): Hard edges look razor sharp; Prop corners never catch highlights; 3D model looks fake; model looks low quality
 - [UV mapping](lessons/uv-mapping.md) (UVs, UV unwrap, unwrapping, UV coordinates, UV channels, texture coordinates): texture is stretched or blurry on some faces; visible seams; lightmap artifacts or bleeding
 - [Modular environment kits](lessons/modular-kits.md) (modular level kit, snap grid, kitbashing, grid snapping, pivot placement, modular walls): Seams between wall pieces; Modular tiles overlap
 - [Texel density](lessons/texel-density.md) (texel density, pixels per meter, px/m, texture budget, checker texture): one prop sharp, the next one blurry; texture memory over budget; checker squares differ in size
@@ -394,11 +513,11 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 
 - [A moving highlight](lessons/surface-finish.md) (specular highlight, roughness, metallic workflow, PBR): paint looks too polished; highlights spread too far; everything looks like shiny plastic; a matte prop has a bright glare spot
 - [Decals](lessons/decals.md) (deferred decals, DBuffer decals, screen-space decals, projected decals, box decals, decal projector): bullet holes or grime need to go onto any surface, including curved and moving ones; my decal flickers or z-fights with the wall; the decal stretches on steep or curved surfaces; decals look flat and ignore lighting and the normal map; frame time rises when many decals overlap or one decal covers the screen; i need to hide the seam between two materials or break up a repeating texture
-- [Weathering: wear, dirt, wetness and snow](lessons/weathering-masks.md) (procedural wear, edge wear, cavity dirt, wet surfaces, wetness shader, puddles): dirt and wear need to appear on any asset without hand painting each one; i want rain to make the world wet and leave puddles; snow should cover only the tops of objects and not the undersides; wet surfaces look like plastic or are too dark everywhere, even on metal; the edges of my props look too clean and brand new
+- [Weathering: wear, dirt, wetness and snow](lessons/weathering-masks.md) (procedural wear, edge wear, cavity dirt, wet surfaces, wetness shader, puddles): dirt and wear need to appear on any asset without hand painting each one; i want rain to make the world wet and leave puddles; snow should cover only the tops of objects and not the undersides; wet surfaces look like plastic or are too dark everywhere, even on metal; the edges of my props look too clean and brand new; props look generic; weathering looks random
 - [Triplanar mapping](lessons/triplanar-mapping.md) (triplanar, tri-planar, box mapping, box projection, world aligned texture, world-aligned texture): texture stretches on cliffs and steep terrain; voxel or marching-cubes mesh has no UVs to texture with; terrain texture streaks down vertical faces; triplanar normals look flat or lit from the wrong side; visible seam or muddy band where two projections meet
 - [Height-based material blending](lessons/height-blending.md) (height blend, height lerp, heightmap-based blending, texture splatting, splat map, terrain layer blending): terrain texture transitions look like a blurry cross-fade; sand fades over the rocks instead of settling between them; grass to dirt blend looks smeared and fake; a vertex color blend between two materials looks like a low-opacity overlay; the border between two terrain layers is a straight soft line that ignores the stone shapes
 - [Hiding texture tiling](lessons/anti-tiling.md) (texture tiling, tile breakup, tiling breakup, detiling, de-tiling, anti-tile): i can see the texture repeating on the ground from far away; the terrain shows a grid of bright and dark blobs; large floors or walls look like wallpaper; the texture is seamless but the repetition still shows; randomizing uv offsets made visible lines appear at the tile borders
-- [Subsurface scattering and translucency](lessons/subsurface-scattering.md) (SSS, subsurface scattering, sub-surface scattering, translucency, transmission, BSSRDF): skin looks like plastic or wax; ears and fingers do not glow when lit from behind; leaves and grass look opaque and flat against the sun; bright halo around a character's silhouette or ears after the skin blur; marble, candle or jade looks like painted stone
+- [Subsurface scattering and translucency](lessons/subsurface-scattering.md) (SSS, subsurface scattering, sub-surface scattering, translucency, transmission, BSSRDF): skin looks like plastic or wax; ears and fingers do not glow when lit from behind; leaves and grass look opaque and flat against the sun; bright halo around a character's silhouette or ears after the skin blur; marble, candle or jade looks like painted stone; skin looks like plastic; face looks dead
 - [Microfacet BRDF: GGX, Fresnel and energy](lessons/microfacet-brdf.md) (GGX, Trowbridge-Reitz, Cook-Torrance, Smith G, Schlick Fresnel, F0): rough metal looks dark and muddy next to polished metal; specular highlights sparkle or crawl on glossy normal-mapped surfaces; the highlight on a very smooth surface is a single hot pixel or vanishes; the roughness slider does nothing for half its range and then jumps; metal and plastic look like the same material
 - [Multiple-scattering energy compensation](lessons/multiscatter-energy.md) (multiple scattering, energy compensation, Kulla-Conty, white furnace test, directional albedo, energy preservation): rough metal looks darker than polished metal; roughness slider on a metal also changes its brightness; rough gold or copper looks pale after I fixed the darkening; artists raise base color on rough metals to compensate
 - [Clear coat, sheen, anisotropy and thin film](lessons/material-lobes.md) (clear coat, clearcoat, lacquer, car paint, coat, sheen): car paint looks like flat colored plastic with no depth; velvet or cloth looks like hard plastic with no glow at the edges; brushed metal highlight is a round dot instead of a streak; need a soap bubble, oil slick or beetle shell color shift with angle; adding a coat or sheen layer makes the material brighter than the original
@@ -562,9 +681,9 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 ## Accessibility & localization
 
 - [Accessibility from the start](lessons/planning-accessibility.md) (accessibility, barrier, assist mode, presets, options menu, disabled players): how do I make my game accessible; which accessibility options should my game have; we want to add accessibility before launch; players with disabilities can't finish the game; where do I start with accessibility
-- [Text people can read](lessons/readable-text.md) (text size, font size, readability, contrast ratio, body height, UI scale): text is too small to read on the TV; UI is unreadable on Steam Deck; HUD text disappears against the sky; players say the font is hard to read; text overlaps when I make it bigger
+- [Text people can read](lessons/readable-text.md) (text size, font size, readability, contrast ratio, body height, UI scale): text is too small to read on the TV; UI is unreadable on Steam Deck; HUD text disappears against the sky; players say the font is hard to read; text overlaps when I make it bigger; text is hard to read; text on image
 - [Subtitles and captions](lessons/subtitles-and-captions.md) (subtitles, captions, closed captions, speaker name, reading speed, barks): subtitles are too small; can't tell who is talking; subtitles flash by too fast; deaf players can't hear enemies coming; subtitle text covers the HUD; subtitles are hard to read
-- [More than color, more than sound](lessons/more-than-one-cue.md) (color blindness, color vision deficiency, redundant coding, colorblind mode, visual sound cue, damage indicator): colorblind players can't tell teams apart; I didn't see the enemy warning; players with sound off miss the cue; a red and green puzzle is impossible for some players; the colorblind mode doesn't help
+- [More than color, more than sound](lessons/more-than-one-cue.md) (color blindness, color vision deficiency, redundant coding, colorblind mode, visual sound cue, damage indicator): colorblind players can't tell teams apart; I didn't see the enemy warning; players with sound off miss the cue; a red and green puzzle is impossible for some players; the colorblind mode doesn't help; color-blind players cannot tell teams apart
 - [Controls people can change](lessons/remappable-controls.md) (remapping, rebinding, key bindings, hold to toggle, quick time event, one-handed): can't rebind keys; holding the button hurts my hand; quick time events are impossible for me; controls don't work on AZERTY keyboards; prompts show the wrong button after remapping
 - [Flashing and photosensitivity](lessons/photosensitivity.md) (photosensitivity, photosensitive epilepsy, seizure, flashing, strobe, three flashes): the screen flashes a lot; the lightning effect is too intense; someone had a seizure or felt unwell playing; do I need a photosensitivity warning; explosions strobe the whole screen; add a reduce flashing option
 - [Text that survives translation](lessons/localization-ready-text.md) (localization, internationalization, i18n, string table, placeholder, plural rules): translated text overflows the buttons; German words don't fit; sentences read wrong in other languages; it says 1 items; how do I prepare my game for translation
@@ -573,5 +692,38 @@ Grep this file for a word from the symptom, the technique or its other names. Do
 ## Marketing & launch
 
 - [Store pages, wishlists and demos](lessons/store-page-and-wishlists.md) (store page, steam page, wishlist, coming soon, trailer, capsule art): the store page gets visits but few wishlists; the trailer starts with studio logos; people cannot tell what you do in the game; the page is going up days before launch; the demo is much worse than the game
+- [Know your audience](lessons/know-your-audience.md) (target audience, positioning, steam tags, comparable games, more like this, tag wizard): my game is for everyone; which steam tags should I use; the more like this section shows random games; people wishlist but say it is not what they expected; I do not know which games to compare mine with
+- [The one-line hook](lessons/one-line-hook.md) (game hook, elevator pitch, one sentence pitch, short description, unique selling point, anchor): how do I describe my game in one sentence; nobody stops at my posts; people ask what kind of game it is; my pitch takes five minutes; my short description sounds generic
+- [Capsule art](lessons/capsule-art.md) (Steam capsule, small capsule, header capsule, key art, click-through rate, thumbnail legibility): nobody clicks on my game on Steam; lots of impressions but few visits; you can't read the title in the search list; what size is a Steam capsule; is my capsule good; Steam rejected my capsule image
+- [Trailers that show the game](lessons/game-trailers.md) (game trailer, gameplay trailer, Steam trailer, cold open, shot list, HUD visible): nobody watches my trailer to the end; people ask what you actually do in the game; my trailer looks great but gets no wishlists; how long should a Steam trailer be; the trailer opens with our logo; I have hours of footage and no trailer
+- [Demos and Next Fest](lessons/demos-and-next-fest.md) (steam demo, next fest, median playtime, demo length, demo store page, vertical slice): when should I release my demo; how long should my demo be; we got almost no wishlists from Next Fest; people quit the demo after a few minutes; should the demo stay up after the festival
+- [Press kits and outreach](lessons/press-kits-and-outreach.md) (press kit, media kit, pitch email, review key, embargo, press release): I emailed a hundred YouTubers and nobody answered; how do I get press to cover my game; what goes in a press kit; someone asked me for five Steam keys, is it real; write me an email to a journalist about my game; the key I sent does not work before launch
+- [Translating the store page and the game](lessons/store-localization.md) (store page localization, Simplified Chinese, cost per word, regional wishlists, machine translation, localization QA): which languages should I translate my game into; is it worth translating only the store page; how much does it cost to localize a game; bad reviews from Chinese players about the translation; can I use machine translation for my Steam page; we get many visits from Brazil but no sales
 - [Early access](lessons/early-access.md) (early access, roadmap, update cadence, 1.0 launch, save compatibility, community feedback): we need money to finish the game; players ask when a promised feature is coming; an update broke everyone's saves; no update has shipped in months; reviews say there is nothing to do yet
 - [Age ratings](lessons/age-ratings.md) (age rating, pegi, esrb, iarc, usk, content survey): we want to add loot boxes; the store asks for a content questionnaire; the rating came back higher than expected; the game is not visible in one country; cut content is still inside the build
+- [After launch](lessons/after-launch-sales.md) (long tail, update visibility round, seasonal sale, steam bundle, post-launch support, live updates): sales fell off a cliff after launch; should I keep updating my game or move on; when should I use my update visibility rounds; our update did not bring any sales; how much will my game sell in its second year
+- [Market research](lessons/market-research.md) (market research, boxleiter method, sales per review, steamdb, vg insights, gamalytic): is this genre oversaturated; how many copies did this game sell; how much money will my game make; is there a market for my idea; which genre should I make; are steam sales estimates accurate
+- [Steam visibility](lessons/steam-visibility.md) (steam algorithm, visibility, popular upcoming, personal calendar, new and trending, discovery queue): how many wishlists do I need to launch; Steam is not showing my game to anyone; traffic died a week after release; should I delay until I have 7,000 wishlists; when should I use an update visibility round
+- [Pricing and discounts](lessons/pricing-and-discounts.md) (base price, regional pricing, launch discount, seasonal sale, discount cooldown, wishlist email): what should my game cost; how much should I discount my game at launch; Steam will not let me add a discount; can I join the summer sale if I just released; I raised the price and lost my launch discount; wishlists are not converting during sales
+- [Launch week](lessons/launch-week.md) (launch week, release checklist, first week sales, wishlist conversion, refund rate, launch discount): how many copies will I sell from my wishlists; we launch next week and I do not know what is missing; launch day sales are much lower than expected; our refund rate looks high; a crash is all over the first reviews; sales dropped by half on day two
+- [Marketing budget and paid ads](lessons/marketing-budget-and-paid-ads.md) (cost per wishlist, break-even, marketing budget, paid ads, Reddit ads, UTM tracking): are paid ads worth it for my indie game; how much should I spend on marketing; Reddit ads get clicks but no wishlists; what is a good cost per wishlist; I spent money on ads and nothing sold; the ad dashboard and Steam show different numbers
+- [Publisher or self-publish](lessons/publisher-or-self-publish.md) (publishing agreement, recoup, advance, revenue share, net revenue, milestone payment): a publisher offered us a deal, is it good; what does recoup mean in a publishing contract; should I find a publisher or release it myself; the game sold well but we have not been paid; what percentage does an indie publisher take; how do I get the rights to my game back
+
+## Social media & community
+
+- [Choosing your channels](lessons/choosing-your-channels.md) (social media platforms, indie game marketing, bluesky, tiktok, reddit, link in bio): which social media should I use for my game; I post everywhere and nothing happens; is Twitter still worth it for game developers; only other developers like my posts; my posts with a Steam link get no views
+- [Posts that show the game](lessons/posts-that-show-the-game.md) (gif, gameplay clip, before and after, screenshot saturday, alt text, captions): I never know what to post about my game; my gifs get no likes; how do I make a good gif of my game; my work is not visual enough to post; the clip looks blurry or tiny on a phone
+- [The first three seconds](lessons/first-three-seconds.md) (video hook, first three seconds, audience retention, skip rate, average watch time, For You feed): people swipe away right away; my retention drops in the first seconds; what is a good hook for a game video; how does the TikTok algorithm work; my videos never leave a few hundred views; people leave after the hook
+- [Short videos that bring wishlists](lessons/short-form-video.md) (short-form video, TikTok, Instagram Reels, YouTube Shorts, average watch time, views per wishlist): my TikTok got views but no wishlists; how many views do I need for a wishlist; my shorts are stuck at a few hundred views; is TikTok worth it for an indie game; what should I post about my game; Steam does not show where the wishlists came from
+- [Streamers and creators](lessons/streamers-and-creators.md) (streamers, influencer marketing, youtubers, steam curator connect, review keys, sponsored stream): how do I get streamers to play my game; no YouTuber answers my emails; should I pay a streamer; a streamer asked for keys, is it real; big streamer played it and nothing happened; do creators have to say they got a free key
+- [Devlogs](lessons/devlogs.md) (devlog, development log, youtube channel, dev diary, steam announcements, utm link): my devlog gets views but no wishlists; only other developers watch my videos; should I start a youtube channel for my game; what should I write in a devlog; devlogs take too much time; nobody reads my updates
+- [Posting without burning out](lessons/posting-without-burning-out.md) (posting schedule, content batching, creator burnout, content calendar, consistency, solo developer): I can't keep up with posting every day; marketing takes all my development time; I feel guilty when I don't post; how often should I post about my game; I stopped posting and don't know how to start again
+- [Measuring social media](lessons/measuring-social.md) (utm, wishlist attribution, tracked visits, in-app browser, lift, baseline): my video got 100k views but UTM shows no wishlists; which social network brings wishlists; Steam UTM shows visits but zero conversions; how many wishlists per view is normal; did that Reddit post help or was it the festival
+
+## Selling games in the age of AI
+
+- [Crowded stores](lessons/crowded-stores.md) (steam releases per year, market saturation, oversupply, ai disclosure, fewer than 10 reviews, discoverability): too many games come out on Steam; is it still worth making an indie game; AI slop is burying my game; how many Steam games get no reviews; why does nobody notice my game
+- [Slop in the feeds](lessons/slop-in-feeds.md) (AI slop, inauthentic content, YouTube monetization policy, AI label, mass-produced content, original content): my views dropped and I blame AI videos; people say my trailer is AI and it is not; can I post 10 AI clips a day; do I have to label AI on YouTube; YouTube says my content is inauthentic; our clips all look the same
+- [AI in marketing work](lessons/ai-in-marketing-work.md) (AI marketing, ChatGPT for game marketing, AI captions, feedback analysis, human in the loop, store description): write my Steam posts for me; our posts sound like every other game; I have 300 comments and no time to read them; the store text says we have a feature we do not have; players accuse our ad of being AI; can I let a bot run our social accounts
+- [Clones, fakes and scams](lessons/clones-and-fakes.md) (game clone, copycat game, DMCA, takedown notice, steam key scam, fake playtest): someone cloned my game; my game is on the app store and I did not put it there; is this key request real; can I copyright my game mechanic; should I skip the demo so nobody copies it; someone sent me their game to test on discord
+- [Found by AI search](lessons/found-by-ai-search.md) (AI search, AI Overviews, generative engine optimization, GEO, answer engine, llms.txt): ChatGPT says our game has no co-op; Google answers and nobody clicks our site; should I add llms.txt; an agency offers us GEO for a monthly fee; AI recommends our competitors and not us; should I block AI crawlers on our site

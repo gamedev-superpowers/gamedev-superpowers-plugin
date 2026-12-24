@@ -14,6 +14,16 @@ Every lesson by area. A slug is the file `lessons/<slug>.md`.
 - **Level design:** `level-blockout`, `level-design-principles`, `guiding-with-shape-and-light`, `level-flow`, `encounter-design`, `multiplayer-maps`
 - **Design problems:** `loops-and-arcs`, `optimizing-the-fun-out`, `metrics-driven-balance`, `showing-enemy-intent`, `puzzle-design`, `dark-patterns`, `cursed-design-problems`, `skill-based-matchmaking`
 - **Story & dialogue:** `diegetic-and-non-diegetic`, `environmental-storytelling`, `branching-structures`, `storylets`, `dialogue-scripting`, `ludonarrative-alignment`, `narrative-pacing-and-framing`, `dynamic-dialogue-rules`
+- **Train your eye:** `seeing-vs-naming`, `taste-is-trainable`, `squint-test`, `describe-before-you-judge`, `first-read`, `contrast-and-affinity`, `why-we-like-it`
+- **Light and dark:** `notan`, `local-value`, `relative-value`, `value-key`, `edges`
+- **Color:** `hue-value-chroma`, `color-schemes`, `color-proportion`, `color-is-relative`, `color-temperature`, `mixing-color`, `color-and-emotion`, `palette-building`, `beautiful-gradients`, `perceptual-color-spaces`, `gamut-masking`, `color-script`
+- **Painting light:** `anatomy-of-shading`, `cast-shadows`, `hard-and-soft-light`, `light-direction`, `warm-light-cool-shadow`, `atmospheric-perspective`, `key-to-fill-ratio`, `bounce-light`, `reading-materials`
+- **Composition:** `visual-hierarchy`, `balance`, `leading-lines`, `negative-space`, `framing-and-crop`, `depth-layers`, `rhythm-and-variation`, `big-medium-small`, `gestalt-grouping`, `thirds-and-golden-ratio`
+- **Drawing and form:** `line-quality`, `build-from-primitives`, `simplification`, `gesture`, `straights-against-curves`, `linear-perspective`, `ellipses`, `cross-contours`, `foreshortening`, `lens-and-field-of-view`
+- **Figures that act:** `figure-proportions`, `head-construction`, `character-design`, `weight-and-balance`, `facial-expression`, `arcs-and-easing`, `anticipation-and-follow-through`, `staging`, `drapery`
+- **Style and finish:** `what-is-style`, `constraints`, `studying-references`, `style-map`, `mood-and-story`, `pixel-clusters`, `texture-and-detail`, `photographic-exposure`, `art-direction`
+- **Judgment and practice:** `practice-that-works`, `thumbnails-and-iteration`, `giving-critique`, `curating`, `directing-with-words`, `ai-default-look`
+- **Type and interface:** `choosing-type`, `line-length-and-leading`, `grids-and-alignment`, `type-hierarchy`, `spacing-systems`, `kerning-and-tracking`, `pairing-type`, `icon-systems`, `depth-and-shadows`, `interface-color`, `logos`, `chart-design`
 - **Visual foundations:** `shape-language`, `silhouette-readability`, `squash-and-stretch`, `color-harmony-and-saturation-budgets`, `composition-and-focal-point`, `areas-of-rest-and-detail-density`, `value-grouping`, `timing-and-spacing`, `tangents-and-depth-clarity`, `scale-proportion-and-consistency`, `lighting-for-readability-and-mood`, `color-value-hierarchy`
 - **2D game art:** `sprite-sheet-animation`, `parallax-layers`, `pixel-scaling`, `palette-ramps`, `subpixel-animation`
 - **Retro hardware tricks:** `pixel-aspect-ratio`, `crt-blending`, `palette-tricks`, `ordered-dithering`, `tile-reuse`, `prerendered-views`
@@ -42,4 +52,6 @@ Every lesson by area. A slug is the file `lessons/<slug>.md`.
 - **Making the game:** `roles-on-a-game-team`, `scope-and-cutting`, `one-page-design-docs`, `preproduction-first-playable`, `vertical-slice`, `small-mixed-teams`, `fixed-time-variable-scope`, `finishing-a-game`, `learning-from-postmortems`, `version-control-for-games`, `build-automation`
 - **Playtests & QA:** `running-a-playtest`, `bug-reports-and-triage`, `embedded-qa`, `automated-gameplay-tests`, `store-review-and-compatibility`
 - **Accessibility & localization:** `planning-accessibility`, `readable-text`, `subtitles-and-captions`, `more-than-one-cue`, `remappable-controls`, `photosensitivity`, `localization-ready-text`, `pseudolocalization`
-- **Marketing & launch:** `store-page-and-wishlists`, `early-access`, `age-ratings`
+- **Marketing & launch:** `store-page-and-wishlists`, `know-your-audience`, `one-line-hook`, `capsule-art`, `game-trailers`, `demos-and-next-fest`, `press-kits-and-outreach`, `store-localization`, `early-access`, `age-ratings`, `after-launch-sales`, `market-research`, `steam-visibility`, `pricing-and-discounts`, `launch-week`, `marketing-budget-and-paid-ads`, `publisher-or-self-publish`
+- **Social media & community:** `choosing-your-channels`, `posts-that-show-the-game`, `first-three-seconds`, `short-form-video`, `streamers-and-creators`, `devlogs`, `posting-without-burning-out`, `measuring-social`
+- **Selling games in the age of AI:** `crowded-stores`, `slop-in-feeds`, `ai-in-marketing-work`, `clones-and-fakes`, `found-by-ai-search`

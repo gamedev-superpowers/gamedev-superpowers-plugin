@@ -66,6 +66,14 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 - players miss the in-world indicator: [Diegetic and non-diegetic cues](../lessons/diegetic-and-non-diegetic.md)
 - players skip all the dialogue: [Narrative pacing and framing](../lessons/narrative-pacing-and-framing.md)
 
+## Light and dark
+
+- highlight looks dull: [Value is relative](../lessons/relative-value.md)
+
+## Figures that act
+
+- players miss important events: [Staging](../lessons/staging.md)
+
 ## Visual foundations
 
 - Players miss the objective: [Value grouping](../lessons/value-grouping.md)
@@ -92,3 +100,7 @@ Then match what the user sees to the lines below. More than one can apply. Skip 
 
 - players complain the image looks blurry or broken at the edges: [Lens effects: chromatic aberration, vignette and grain](../lessons/lens-effects.md)
 - bokeh highlights are dull grey instead of bright discs: [Depth of field and bokeh](../lessons/depth-of-field.md)
+
+## Marketing & launch
+
+- people quit the demo after a few minutes: [Demos and Next Fest](../lessons/demos-and-next-fest.md)
